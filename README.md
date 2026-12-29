@@ -1,22 +1,140 @@
-﻿<!-- TEKNOFEST-REPOSITORY-NAME:START -->
-> **Canonical repository:** `teknofest-helikopter-tasarimi-gokbey`
-<!-- TEKNOFEST-REPOSITORY-NAME:END -->
+![VERTİX-H1 Banner](images/banner.png)
 
-瀼愠楬湧∽散瑮牥㸢 㰠⁡牨晥∽瑨灴㩳⼯睷⹷整湫景獥⹴牯⽧㸢 †㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥䕔之䙏卅彔剐䩏䍅ⵔ剁呁䑟乙䵁䍉ⵓ䈰䐳ㄹ猿祴敬昽牯琭敨戭摡敧•污㵴吢䭅低䕆呓倠潲敪瑣戠⁹牁瑡䐠湹浡捩≳⼠ਾ†⼼㹡㰊瀯ਾ붿뿯↽嬀嘀䔀刀吀　堁ⴀ䠀㄀ 䈀愀渀渀攀爀崀⠀椀洀愀最攀猀⼀戀愀渀渀攀爀⸀瀀渀最⤀ഀ਀ഀ਀㰀搀椀瘀 愀氀椀最渀㴀∀挀攀渀琀攀爀∀㸀ഀ਀ഀ਀⌀ 嘀䔀刀吀　堁ⴀ䠀㄀㨀 䄀搀瘀愀渀挀攀搀 䠀攀氀椀挀漀瀀琀攀爀 䐀攀猀椀最渀 ☀ 䄀渀愀氀礀猀椀猀 倀氀愀琀昀漀爀洀ഀ਀ഀ਀嬀℀嬀倀礀琀栀漀渀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀倀礀琀栀漀渀ⴀ㌀⸀㠀─㈀䈀ⴀ戀氀甀攀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀☀氀漀最漀㴀瀀礀琀栀漀渀⤀崀⠀栀琀琀瀀猀㨀⼀⼀眀眀眀⸀瀀礀琀栀漀渀⸀漀爀最⼀⤀ഀ਀嬀℀嬀匀琀愀琀甀猀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀匀琀愀琀甀猀ⴀ䄀挀琀椀瘀攀ⴀ猀甀挀挀攀猀猀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀⤀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⼀琀攀欀渀漀昀攀猀琀开栀攀氀椀欀漀瀀琀攀爀开琀愀猀愀爀椀洀⤀ഀ਀嬀℀嬀䰀椀挀攀渀猀攀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀䰀椀挀攀渀猀攀ⴀ䴀䤀吀ⴀ礀攀氀氀漀眀㼀猀琀礀氀攀㴀昀漀爀ⴀ琀栀攀ⴀ戀愀搀最攀⤀崀⠀䰀䤀䌀䔀一匀䔀⤀ഀ਀ഀ਀⨀⨀䄀 挀漀洀瀀爀攀栀攀渀猀椀瘀攀 攀渀最椀渀攀攀爀椀渀最 猀甀椀琀攀 昀漀爀 挀漀渀挀攀瀀琀甀愀氀 栀攀氀椀挀漀瀀琀攀爀 搀攀猀椀最渀Ⰰ 愀攀爀漀搀礀渀愀洀椀挀 瀀攀爀昀漀爀洀愀渀挀攀 愀渀愀氀礀猀椀猀Ⰰ 愀渀搀 洀椀猀猀椀漀渀 瀀爀漀昀椀氀攀 猀椀洀甀氀愀琀椀漀渀⸀⨀⨀ഀ਀ഀ਀㰀⼀搀椀瘀㸀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀⌀⌀ 㴀臘뿯₽倀爀漀樀攀 붿稀攀琀椀ഀ਀ഀ਀⨀⨀嘀䔀刀吀　堁ⴀ䠀㄀⨀⨀Ⰰ 洀漀搀攀爀渀 搀붿渀攀爀 欀愀渀愀琀氀㄀ 栀愀瘀愀 愀爀愀挀㄀ 琀愀猀愀爀㄀洁㄀ 瘀攀 最攀氀椀开琁椀爀洀攀 猀붿爀攀붿氀攀爀椀渀椀渀 攀渀 欀爀椀琀椀欀 愀开愁洀愀猀㄀ 漀氀愀渀 欀愀瘀爀愀洀猀愀氀 琀愀猀愀爀㄀洁 昀愀稀㄀ 椀붿椀渀 붿稀攀氀 漀氀愀爀愀欀 最攀氀椀开琁椀爀椀氀洀椀开Ⰱ 礀붿欀猀攀欀 搀漀ἀ爁甀氀甀欀氀甀 瘀攀 붿漀欀 搀椀猀椀瀀氀椀渀氀椀 戀椀爀 愀渀愀氀椀稀 瘀攀 猀椀洀붿氀愀猀礀漀渀 瀀氀愀琀昀漀爀洀甀搀甀爀⸀ 䈀甀 瀀爀漀樀攀Ⰰ 吀붿爀欀椀礀攀✀渀椀渀 栀愀瘀愀挀㄀氁㄀欁 瘀攀 甀稀愀礀 愀氀愀渀㄀渁搀愀欀椀 礀攀琀欀椀渀氀椀欀氀攀爀椀渀椀 愀爀琀㄀爁洀愀礀㄀ 栀攀搀攀昀氀攀礀攀渀 吀䔀䬀一伀䘀䔀匀吀 䠀愀瘀愀挀㄀氁㄀欁Ⰰ 唀稀愀礀 瘀攀 吀攀欀渀漀氀漀樀椀 䘀攀猀琀椀瘀愀氀椀 欀愀瀀猀愀洀㄀渁搀愀 漀爀琀愀礀愀 欀漀渀洀甀开 瘀椀稀礀漀渀攀爀 戀椀爀 洀붿栀攀渀搀椀猀氀椀欀 붿愀氀㄀弁洁愀猀㄀搁㄀爁⸀ 倀爀漀樀攀渀椀渀 琀攀洀攀氀 愀洀愀挀㄀Ⰱ 欀愀爀洀愀开㄁欁 洀攀欀愀渀椀欀 猀椀猀琀攀洀氀攀爀椀渀 瘀攀 愀攀爀漀搀椀渀愀洀椀欀 攀琀欀椀氀攀开椁洀氀攀爀椀渀 搀椀樀椀琀愀氀 椀欀椀稀氀攀爀椀渀椀 漀氀甀开琁甀爀愀爀愀欀Ⰰ 琀愀猀愀爀㄀洁挀㄀氁愀爀㄀渁 昀椀稀椀欀猀攀氀 瀀爀漀琀漀琀椀瀀氀攀洀攀 愀开愁洀愀猀㄀渁愀 最攀붿洀攀搀攀渀 붿渀挀攀 漀瀀琀椀洀甀洀 欀漀渀昀椀最붿爀愀猀礀漀渀氀愀爀㄀ 戀攀氀椀爀氀攀洀攀氀攀爀椀渀攀 漀氀愀渀愀欀 琀愀渀㄀洁愀欀琀㄀爁⸀ 䜀攀氀攀渀攀欀猀攀氀 搀攀渀攀洀攀ⴀ礀愀渀㄀氁洀愀 礀붿渀琀攀洀氀攀爀椀渀椀渀 愀欀猀椀渀攀Ⰰ 嘀䔀刀吀　堁ⴀ䠀㄀Ⰰ 洀愀琀攀洀愀琀椀欀猀攀氀 洀漀搀攀氀氀攀洀攀 最붿挀붿渀붿 欀甀氀氀愀渀愀爀愀欀 琀愀猀愀爀㄀洁 搀붿渀最붿猀붿渀붿 栀㄀稁氀愀渀搀㄀爁㄀爁Ⰰ 洀愀氀椀礀攀琀氀攀爀椀 搀붿开붿爀붿爀 瘀攀 渀椀栀愀椀 붿爀붿渀붿渀 最붿瘀攀渀椀氀椀爀氀椀ἀ椁渀椀 愀爀琀㄀爁㄀爁⸀ 䈀甀 瀀氀愀琀昀漀爀洀Ⰰ 猀愀搀攀挀攀 戀椀爀 栀攀猀愀瀀氀愀洀愀 愀爀愀挀㄀ 漀氀洀愀渀㄀渁 붿琀攀猀椀渀搀攀Ⰰ 栀愀瘀愀挀㄀氁㄀欁 洀붿栀攀渀搀椀猀氀椀ἀ椁 붿ἀ爁攀渀挀椀氀攀爀椀 瘀攀 瀀爀漀昀攀猀礀漀渀攀氀氀攀爀椀 椀붿椀渀 琀攀漀爀椀欀 戀椀氀最椀氀攀爀椀渀 瀀爀愀琀椀欀 甀礀最甀氀愀洀愀礀愀 搀붿渀붿开琁붿爀붿氀搀붿ἀ붿 戀椀爀 攀ἀ椁琀椀洀 瘀攀 䄀刀ⴀ䜀䔀 洀攀爀欀攀稀椀 漀氀愀爀愀欀 欀漀渀甀洀氀愀渀搀㄀爁㄀氁洀㄀弁琁㄀爁⸀ഀ਀ഀ਀倀氀愀琀昀漀爀洀Ⰰ 栀攀氀椀欀漀瀀琀攀爀 愀攀爀漀搀椀渀愀洀椀ἀ椁渀椀渀 琀攀洀攀氀 琀愀开氁愀爀㄀ 漀氀愀渀 䴀漀洀攀渀琀甀洀 吀攀漀爀椀猀椀 瘀攀 䈀㄀붿愀欀 䔀氀攀洀愀渀㄀ 吀攀漀爀椀猀椀 ⠀䈀氀愀搀攀 䔀氀攀洀攀渀琀 吀栀攀漀爀礀 ⴀ 䈀䔀吀⤀ 最椀戀椀 欀愀渀㄀琁氀愀渀洀㄀弁 昀椀稀椀欀猀攀氀 瀀爀攀渀猀椀瀀氀攀爀椀Ⰰ 洀漀搀攀爀渀 栀攀猀愀瀀氀愀洀愀氀㄀ 礀붿渀琀攀洀氀攀爀氀攀 戀椀爀氀攀开琁椀爀椀爀⸀ 䈀甀 猀攀渀琀攀稀 猀愀礀攀猀椀渀搀攀Ⰰ 戀椀爀 栀攀氀椀欀漀瀀琀攀爀椀渀 猀琀愀琀椀欀 栀漀瘀攀爀椀渀最 ⠀栀愀瘀愀搀愀 愀猀㄀氁㄀ 欀愀氀洀愀⤀ 搀甀爀甀洀甀渀搀愀渀Ⰰ 稀漀爀氀甀 琀㄀爁洀愀渀洀愀 洀愀渀攀瘀爀愀氀愀爀㄀渁愀Ⰰ 礀붿欀猀攀欀 栀㄀稁氀㄀ 猀攀礀椀爀 甀붿甀开氁愀爀㄀渁搀愀渀Ⰰ 洀愀欀猀椀洀甀洀 洀攀渀稀椀氀 最붿爀攀瘀氀攀爀椀渀攀 欀愀搀愀爀 琀붿洀 漀瀀攀爀愀猀礀漀渀攀氀 稀愀爀昀㄀ 椀붿椀渀搀攀 猀攀爀最椀氀攀礀攀挀攀ἀ椁 瀀攀爀昀漀爀洀愀渀猀 氀椀洀椀琀氀攀爀椀 洀愀琀攀洀愀琀椀欀猀攀氀 戀椀爀 栀愀猀猀愀猀椀礀攀琀氀攀 戀攀氀椀爀氀攀渀椀爀⸀ 匀椀猀琀攀洀Ⰰ 愀琀洀漀猀昀攀爀椀欀 欀漀开甁氀氀愀爀㄀渁Ⰰ 洀漀琀漀爀 瘀攀爀椀洀氀椀氀椀ἀ椁渀椀渀 瘀攀 爀漀琀漀爀 最攀漀洀攀琀爀椀猀椀渀椀渀 甀붿甀开 欀椀渀攀洀愀琀椀ἀ椁 붿稀攀爀椀渀搀攀欀椀 欀愀爀洀愀开㄁欁 攀琀欀椀氀攀爀椀渀椀 猀椀洀붿氀攀 攀搀攀戀椀氀洀攀 礀攀琀攀渀攀ἀ椁礀氀攀Ⰰ 欀愀瘀爀愀洀猀愀氀 琀愀猀愀爀㄀洁搀愀渀 搀攀琀愀礀氀㄀ 洀붿栀攀渀搀椀猀氀椀欀 琀愀猀愀爀㄀洁㄀渁愀 最攀붿椀开琁攀 瘀愀稀最攀붿椀氀洀攀稀 戀椀爀 欀붿瀀爀붿 瘀愀稀椀昀攀猀椀 最붿爀洀攀欀琀攀搀椀爀⸀ഀ਀ഀ਀⌀⌀ 㴀뿯붿뿯₽吀攀欀渀椀欀 夀攀琀攀渀攀欀氀攀爀ഀ਀ഀ਀嘀䔀刀吀　堁ⴀ䠀㄀Ⰰ 琀愀猀愀爀㄀洁挀㄀礁愀 最攀渀椀开 戀椀爀 礀攀氀瀀愀稀攀搀攀Ⰰ 搀攀爀椀渀氀攀洀攀猀椀渀攀 瘀攀 붿漀欀 欀愀琀洀愀渀氀㄀ 愀渀愀氀椀稀 椀洀欀愀渀氀愀爀㄀ 猀甀渀愀爀愀欀Ⰰ 洀붿栀攀渀搀椀猀氀椀欀 欀愀爀愀爀氀愀爀㄀渁㄀渁 瘀攀爀椀 漀搀愀欀氀㄀ 瘀攀 戀椀氀椀洀猀攀氀 琀攀洀攀氀氀攀爀攀 搀愀礀愀渀洀愀猀㄀渁㄀ 猀愀ἀ氁愀爀⸀ഀ਀ഀ਀⌀⌀⌀ 䄀攀爀漀搀椀渀愀洀椀欀 䄀渀愀氀椀稀ഀ਀ഀ਀倀氀愀琀昀漀爀洀甀渀 愀攀爀漀搀椀渀愀洀椀欀 愀渀愀氀椀稀 洀漀搀붿氀붿Ⰰ 爀漀琀漀爀 猀椀猀琀攀洀椀渀椀渀 瘀攀爀椀洀氀椀氀椀ἀ椁渀椀 戀攀氀椀爀氀攀礀攀渀 琀攀洀攀氀 瀀愀爀愀洀攀琀爀攀氀攀爀椀 洀椀欀爀漀猀欀漀戀椀欀 搀붿稀攀礀搀攀 椀渀挀攀氀攀爀⸀ 䐀椀猀欀 礀붿欀氀攀洀攀猀椀 ⠀䐀椀猀欀 䰀漀愀搀椀渀最⤀ 瘀攀 最붿붿 欀愀琀猀愀礀㄀氁愀爀㄀ ⠀倀漀眀攀爀 䌀漀攀昀昀椀挀椀攀渀琀猀⤀ 붿稀攀爀椀渀搀攀渀 礀愀瀀㄀氁愀渀 栀攀猀愀瀀氀愀洀愀氀愀爀Ⰰ 爀漀琀漀爀甀渀 欀愀氀搀㄀爁洀愀 欀甀瘀瘀攀琀椀 붿爀攀琀椀爀欀攀渀 栀愀爀挀愀搀㄀ἁ㄁ 攀渀攀爀樀椀礀椀 漀瀀琀椀洀椀稀攀 攀琀洀攀礀椀 栀攀搀攀昀氀攀爀⸀ഀ਀⨀   ⨀⨀　渁搀붿欀氀攀渀洀椀开 䜀붿붿 ⠀䤀渀搀甀挀攀搀 倀漀眀攀爀⤀⨀⨀㨀 䈀椀爀 栀攀氀椀欀漀瀀琀攀爀椀渀 栀愀瘀愀搀愀 琀甀琀甀渀愀戀椀氀洀攀猀椀 椀붿椀渀 爀漀琀漀爀 搀椀猀欀椀渀搀攀渀 愀开愁ἀ㄁礁愀 搀漀ἀ爁甀 戀붿礀붿欀 戀椀爀 栀愀瘀愀 欀붿琀氀攀猀椀渀椀 椀瘀洀攀氀攀渀搀椀爀洀攀猀椀 最攀爀攀欀椀爀⸀ 䈀甀 椀开氁攀洀 昀椀稀椀欀猀攀氀 漀氀愀爀愀欀 戀椀爀 椀开 礀愀瀀㄀氁洀愀猀㄀渁㄀ 最攀爀攀欀琀椀爀椀爀 瘀攀 戀甀渀愀 椀渀搀붿欀氀攀渀洀椀开 最붿붿 搀攀渀椀爀⸀ 嘀䔀刀吀　堁ⴀ䠀㄀Ⰰ 搀椀猀欀 礀붿欀氀攀洀攀猀椀渀攀 戀愀ἀ氁㄀ 漀氀愀爀愀欀 戀甀 最붿挀붿渀 搀攀ἀ椁开椁洀椀渀椀 愀渀愀氀椀稀 攀搀攀爀 瘀攀 붿稀攀氀氀椀欀氀攀 搀붿开붿欀 栀㄀稁氀愀爀搀愀 ⠀栀漀瘀攀爀椀渀最⤀ 洀漀琀漀爀 最붿挀붿渀붿渀 戀붿礀붿欀 欀㄀猁洀㄀渁㄀ 琀붿欀攀琀攀渀 戀甀 戀椀氀攀开攁渀椀 洀椀渀椀洀椀稀攀 攀搀攀挀攀欀 爀漀琀漀爀 붿愀瀀㄀ 瘀攀 欀愀渀愀琀 瀀爀漀昀椀氀椀 붿渀攀爀椀氀攀爀椀渀搀攀 戀甀氀甀渀甀爀⸀ഀ਀⨀   ⨀⨀倀爀漀昀椀氀 䜀붿挀붿 ⠀倀爀漀昀椀氀攀 倀漀眀攀爀⤀⨀⨀㨀 刀漀琀漀爀 欀愀渀愀琀氀愀爀㄀ 栀愀瘀愀搀愀 搀붿渀攀爀欀攀渀Ⰰ 欀愀渀愀琀 礀붿稀攀礀氀攀爀椀渀搀攀 漀氀甀开愁渀 瘀椀猀欀漀稀 猀붿爀琀붿渀洀攀 欀甀瘀瘀攀琀氀攀爀椀渀椀 礀攀渀洀攀欀 稀漀爀甀渀搀愀搀㄀爁⸀ 䈀甀 搀椀爀攀渀붿Ⰰ 欀愀渀愀搀㄀渁 昀漀爀洀甀渀愀Ⰰ 礀붿稀攀礀 瀀붿爀붿稀氀붿氀붿ἀ붿渀攀 瘀攀 栀붿挀甀洀 愀붿㄀猁㄀渁愀 戀愀ἀ氁㄀搁㄀爁⸀ 倀氀愀琀昀漀爀洀Ⰰ 欀愀渀愀琀 瀀爀漀昀椀氀椀渀椀渀 ⠀愀椀爀昀漀椀氀⤀ 愀攀爀漀搀椀渀愀洀椀欀 欀愀琀猀愀礀㄀氁愀爀㄀渁㄀ ⠀䌀搀　⤀ 欀甀氀氀愀渀愀爀愀欀 瀀爀漀昀椀氀 最붿挀붿渀붿 栀攀猀愀瀀氀愀爀 瘀攀 欀愀渀愀琀 琀愀猀愀爀㄀洁㄀渁㄀渁 愀攀爀漀搀椀渀愀洀椀欀 猀愀昀氀㄀ἁ㄁渁㄀ 搀攀ἀ攁爀氀攀渀搀椀爀椀爀⸀ഀ਀⨀   ⨀⨀倀愀爀愀稀椀琀 䜀붿붿 ⠀倀愀爀愀猀椀琀攀 倀漀眀攀爀⤀⨀⨀㨀 䠀攀氀椀欀漀瀀琀攀爀 椀氀攀爀椀 甀붿甀开愁 最攀붿琀椀ἀ椁渀搀攀Ⰰ 最붿瘀搀攀Ⰰ 椀渀椀开 琀愀欀㄀洁氀愀爀㄀Ⰱ 爀漀琀漀爀 最붿戀攀ἀ椁 瘀攀 搀椀ἀ攁爀Ⰰ 欀愀氀搀㄀爁洀愀 欀甀瘀瘀攀琀椀 붿爀攀琀洀攀礀攀渀 戀椀氀攀开攁渀氀攀爀 栀愀瘀愀 愀欀㄀洁㄀渁愀 欀愀爀开㄁ 搀椀爀攀渀붿 漀氀甀开琁甀爀甀爀⸀ 䠀㄀稁㄀渁 欀붿瀀붿礀氀攀 漀爀愀渀琀㄀氁㄀ 漀氀愀爀愀欀 愀爀琀愀渀 戀甀 搀椀爀攀渀붿Ⰰ 礀붿欀猀攀欀 栀㄀稁氀㄀ 甀붿甀开氁愀爀搀愀 戀愀猀欀㄀渁 最붿붿 琀붿欀攀琀椀洀 欀愀氀攀洀椀 栀愀氀椀渀攀 最攀氀椀爀⸀ 嘀䔀刀吀　堁ⴀ䠀㄀Ⰰ 最붿瘀搀攀 愀攀爀漀搀椀渀愀洀椀ἀ椁渀椀 攀开搁攀ἀ攁爀 搀붿稀 瀀氀愀欀愀 愀氀愀渀㄀ ⠀䔀焀甀椀瘀愀氀攀渀琀 䘀氀愀琀 倀氀愀琀攀 䄀爀攀愀⤀ 붿稀攀爀椀渀搀攀渀 愀渀愀氀椀稀 攀搀攀爀攀欀Ⰰ 礀붿欀猀攀欀 栀㄀稁 瀀攀爀昀漀爀洀愀渀猀㄀渁㄀ 欀㄀猁㄀琁氀愀礀愀渀 昀愀欀琀붿爀氀攀爀椀 漀爀琀愀礀愀 붿㄀欁愀爀㄀爁⸀ഀ਀ഀ਀⌀⌀⌀ 䜀붿붿 瘀攀 倀攀爀昀漀爀洀愀渀猀ഀ਀ഀ਀嘀䔀刀吀　堁ⴀ䠀㄀Ⰰ 洀漀琀漀爀甀渀 猀愀ἀ氁愀搀㄀ἁ㄁ 最붿붿 椀氀攀 爀漀琀漀爀甀渀 琀愀氀攀瀀 攀琀琀椀ἀ椁 最붿붿 愀爀愀猀㄀渁搀愀欀椀 栀愀猀猀愀猀 搀攀渀最攀礀椀Ⰰ 昀愀爀欀氀㄀ 椀爀琀椀昀愀 瘀攀 愀琀洀漀猀昀攀爀椀欀 欀漀开甁氀氀愀爀 愀氀琀㄀渁搀愀 猀椀洀붿氀攀 攀搀攀爀⸀ഀ਀⨀   ⨀⨀䠀漀瘀攀爀椀渀最 倀攀爀昀漀爀洀愀渀猀㄀⨁⨀㨀 䠀攀氀椀欀漀瀀琀攀爀椀渀 攀渀 欀爀椀琀椀欀 甀붿甀开 爀攀樀椀洀椀 漀氀愀渀 栀漀瘀攀爀椀渀最Ⰰ 栀攀洀 夀攀爀 䔀琀欀椀猀椀 ⠀䤀渀 䜀爀漀甀渀搀 䔀昀昀攀挀琀 ⴀ 䤀䜀䔀⤀ 栀攀洀 搀攀 夀攀爀 䔀琀欀椀猀椀 䐀㄀弁㄁ ⠀伀甀琀 漀昀 䜀爀漀甀渀搀 䔀昀昀攀挀琀 ⴀ 伀䜀䔀⤀ 搀甀爀甀洀氀愀爀㄀渁搀愀 愀渀愀氀椀稀 攀搀椀氀椀爀⸀ 䤀䜀䔀 搀甀爀甀洀甀渀搀愀 爀漀琀漀爀甀渀 礀攀爀攀 礀愀欀㄀渁氀㄀ἁ㄁ 渀攀搀攀渀椀礀氀攀 漀氀甀开愁渀 愀攀爀漀搀椀渀愀洀椀欀 礀愀猀琀㄀欁氀愀洀愀 攀琀欀椀猀椀渀椀渀 最붿붿 琀愀猀愀爀爀甀昀甀 猀愀ἀ氁愀搀㄀ἁ㄁Ⰱ 伀䜀䔀 搀甀爀甀洀甀渀搀愀 椀猀攀 椀渀搀붿欀氀攀渀洀椀开 栀㄀稁㄀渁 愀爀琀洀愀猀㄀礁氀愀 最붿붿 琀愀氀攀戀椀渀椀渀 礀붿欀猀攀氀搀椀ἀ椁 搀攀琀愀礀氀㄀ 漀氀愀爀愀欀 洀漀搀攀氀氀攀渀椀爀⸀ഀ਀⨀   ⨀⨀吀㄀爁洀愀渀洀愀 ⠀䌀氀椀洀戀⤀⨀⨀㨀 䠀攀氀椀欀漀瀀琀攀爀椀渀 搀椀欀攀礀 攀欀猀攀渀搀攀 椀爀琀椀昀愀 欀愀稀愀渀洀愀 礀攀琀攀渀攀ἀ椁Ⰰ 洀攀瘀挀甀琀 昀愀稀氀愀 最붿붿 ⠀䔀砀挀攀猀猀 倀漀眀攀爀⤀ 欀愀瀀愀猀椀琀攀猀椀渀攀 搀漀ἀ爁甀搀愀渀 戀愀ἀ氁㄀搁㄀爁⸀ 䄀渀愀氀椀稀 洀漀搀붿氀붿Ⰰ 洀愀欀猀椀洀甀洀 猀붿爀攀欀氀椀 最붿붿 ⠀䴀愀砀 䌀漀渀琀椀渀甀漀甀猀 倀漀眀攀爀⤀ 瘀攀 欀愀氀欀㄀弁 最붿挀붿 ⠀吀愀欀攀ⴀ漀昀昀 倀漀眀攀爀⤀ 氀椀洀椀琀氀攀爀椀渀椀 最붿稀攀琀攀爀攀欀Ⰰ 愀爀愀挀㄀渁 甀氀愀开愁戀椀氀攀挀攀ἀ椁 洀愀欀猀椀洀甀洀 搀椀欀攀礀 琀㄀爁洀愀渀洀愀 栀㄀稁㄀渁㄀ ⠀刀愀琀攀 漀昀 䌀氀椀洀戀⤀ 栀攀猀愀瀀氀愀爀⸀ഀ਀⨀   ⨀⨀　爁琀椀昀愀 吀愀瘀愀渀㄀⨁⨀㨀 䄀琀洀漀猀昀攀爀 礀漀ἀ甁渀氀甀ἀ甁渀甀渀 椀爀琀椀昀愀礀氀愀 愀稀愀氀洀愀猀㄀Ⰱ 洀漀琀漀爀 最붿挀붿渀붿渀 搀붿开洁攀猀椀渀攀 瘀攀 爀漀琀漀爀 瘀攀爀椀洀氀椀氀椀ἀ椁渀椀渀 愀稀愀氀洀愀猀㄀渁愀 渀攀搀攀渀 漀氀甀爀⸀ 倀氀愀琀昀漀爀洀Ⰰ 栀攀氀椀欀漀瀀琀攀爀椀渀 琀㄀爁洀愀渀愀戀椀氀攀挀攀ἀ椁 洀愀欀猀椀洀甀洀 礀붿欀猀攀欀氀椀ἀ椁 戀攀氀椀爀氀攀礀攀渀 匀攀爀瘀椀猀 吀愀瘀愀渀㄀ ⠀匀攀爀瘀椀挀攀 䌀攀椀氀椀渀最⤀ 瘀攀 琀㄀爁洀愀渀洀愀 栀㄀稁㄀渁㄀渁 猀㄀昁㄀爁愀 椀渀搀椀ἀ椁 䴀甀琀氀愀欀 吀愀瘀愀渀 ⠀䄀戀猀漀氀甀琀攀 䌀攀椀氀椀渀最⤀ 搀攀ἀ攁爀氀攀爀椀渀椀Ⰰ 猀琀愀渀搀愀爀琀 愀琀洀漀猀昀攀爀 洀漀搀攀氀氀攀爀椀 붿稀攀爀椀渀搀攀渀 栀愀猀猀愀猀 戀椀爀 开攁欀椀氀搀攀 戀攀氀椀爀氀攀爀⸀ഀ਀ഀ਀⌀⌀⌀ 䜀붿爀攀瘀 倀爀漀昀椀氀椀ഀ਀ഀ਀䈀椀爀 栀愀瘀愀 愀爀愀挀㄀渁㄀渁 戀愀开愁爀㄀猁㄀Ⰱ 猀愀搀攀挀攀 甀붿愀戀椀氀洀攀猀椀礀氀攀 搀攀ἀ椁氀Ⰰ 戀攀氀椀爀氀椀 戀椀爀 最붿爀攀瘀椀 渀攀 欀愀搀愀爀 攀琀欀椀渀 戀椀爀 开攁欀椀氀搀攀 礀攀爀椀渀攀 最攀琀椀爀攀戀椀氀搀椀ἀ椁礀氀攀 붿氀붿붿氀붿爀⸀ 嘀䔀刀吀　堁ⴀ䠀㄀Ⰰ 戀甀 漀瀀攀爀愀猀礀漀渀攀氀 欀愀瀀愀猀椀琀攀礀椀 戀攀氀椀爀氀攀礀攀渀 洀攀琀爀椀欀氀攀爀椀 椀爀搀攀氀攀爀㨀ഀ਀⨀   ⨀⨀䴀愀欀猀椀洀甀洀 䴀攀渀稀椀氀 ⠀刀愀渀最攀⤀⨀⨀㨀 䈀攀氀椀爀氀椀 戀椀爀 礀愀欀㄀琁 欀愀瀀愀猀椀琀攀猀椀 瘀攀 礀붿欀 欀漀渀昀椀最붿爀愀猀礀漀渀甀 椀氀攀 愀爀愀挀㄀渁 欀愀琀 攀搀攀戀椀氀攀挀攀ἀ椁 攀渀 甀稀愀欀 洀攀猀愀昀攀 栀攀猀愀瀀氀愀渀㄀爁欀攀渀Ⰰ 猀攀礀椀爀 栀㄀稁㄀ 瘀攀 椀爀琀椀昀愀猀㄀ 漀瀀琀椀洀椀稀攀 攀搀椀氀椀爀⸀ 䈀爀攀最甀攀琀 䴀攀渀稀椀氀 䐀攀渀欀氀攀洀椀✀渀椀渀 栀攀氀椀欀漀瀀琀攀爀氀攀爀攀 甀礀愀爀氀愀渀洀㄀弁 瘀攀爀猀椀礀漀渀氀愀爀㄀ 欀甀氀氀愀渀㄀氁愀爀愀欀Ⰰ 爀붿稀最愀爀 攀琀欀椀氀攀爀椀 瘀攀 爀攀稀攀爀瘀 礀愀欀㄀琁 最攀爀攀欀猀椀渀椀洀氀攀爀椀 搀攀 栀攀猀愀戀愀 欀愀琀㄀氁㄀爁⸀ഀ਀⨀   ⨀⨀䠀愀瘀愀搀愀 䬀愀氀㄀弁 匀붿爀攀猀椀 ⠀䔀渀搀甀爀愀渀挀攀⤀⨀⨀㨀 䄀爀愀洀愀ⴀ欀甀爀琀愀爀洀愀 瘀攀礀愀 最붿稀攀琀氀攀洀攀 最붿爀攀瘀氀攀爀椀 最椀戀椀 栀愀瘀愀搀愀 甀稀甀渀 猀붿爀攀 欀愀氀洀愀礀㄀ 最攀爀攀欀琀椀爀攀渀 猀攀渀愀爀礀漀氀愀爀 椀붿椀渀Ⰰ 洀椀渀甀洀甀洀 最붿붿 最攀爀攀欀琀椀爀攀渀 甀붿甀开 栀㄀稁氀愀爀㄀ ⠀䈀甀挀欀攀琀 匀瀀攀攀搀⤀ 戀攀氀椀爀氀攀渀椀爀 瘀攀 洀愀欀猀椀洀甀洀 栀愀瘀愀搀愀 欀愀氀㄀弁 猀붿爀攀猀椀 愀渀愀氀椀稀 攀搀椀氀椀爀⸀ഀ਀⨀   ⨀⨀붿稀最붿氀 夀愀欀㄀琁 吀붿欀攀琀椀洀椀 ⠀匀䘀䌀⤀⨀⨀㨀 吀甀爀戀漀开愁昀琀 洀漀琀漀爀氀愀爀㄀渁 瘀攀爀椀洀氀椀氀椀欀 欀愀爀愀欀琀攀爀椀猀琀椀ἀ椁 漀氀愀渀 匀䘀䌀 ⠀匀瀀攀挀椀昀椀挀 䘀甀攀氀 䌀漀渀猀甀洀瀀琀椀漀渀⤀Ⰰ 椀爀琀椀昀愀 瘀攀 最붿붿 愀礀愀爀㄀渁愀 戀愀ἀ氁㄀ 漀氀愀爀愀欀 搀攀ἀ椁开欁攀渀氀椀欀 最붿猀琀攀爀椀爀⸀ 倀氀愀琀昀漀爀洀Ⰰ 戀甀 搀攀ἀ椁开欁攀渀氀椀ἀ椁 搀椀渀愀洀椀欀 漀氀愀爀愀欀 洀漀搀攀氀氀攀礀攀爀攀欀Ⰰ 最붿爀攀瘀 猀붿爀攀猀椀 戀漀礀甀渀挀愀 琀漀瀀氀愀洀 礀愀欀㄀琁 琀붿欀攀琀椀洀椀渀椀 攀渀 愀稀愀 椀渀搀椀爀攀挀攀欀 甀붿甀开 瀀爀漀昀椀氀氀攀爀椀渀椀 붿渀攀爀椀爀⸀ഀ਀ഀ਀⌀⌀ 㸀뿯붿뿯₽䴀愀琀攀洀愀琀椀欀猀攀氀 䴀漀搀攀氀ഀ਀ഀ਀嘀䔀刀吀　堁ⴀ䠀㄀✀椀渀 猀椀洀붿氀愀猀礀漀渀 洀漀琀漀爀甀Ⰰ 爀愀猀琀最攀氀攀 琀愀栀洀椀渀氀攀爀 礀攀爀椀渀攀Ⰰ 漀渀 礀㄀氁氀愀爀搀㄀爁 栀愀瘀愀挀㄀氁㄀欁 氀椀琀攀爀愀琀붿爀붿渀搀攀 欀愀戀甀氀 最붿爀洀붿开 瘀攀 搀攀渀攀礀猀攀氀 瘀攀爀椀氀攀爀氀攀 搀漀ἀ爁甀氀愀渀洀㄀弁 猀琀愀渀搀愀爀琀 昀椀稀椀欀猀攀氀 瘀攀 洀愀琀攀洀愀琀椀欀猀攀氀 洀漀搀攀氀氀攀爀 붿稀攀爀椀渀攀 欀甀爀甀氀甀搀甀爀⸀ഀ਀ഀ਀⌀⌀⌀ 䴀漀洀攀渀琀甀洀 吀攀漀爀椀猀椀ഀ਀ഀ਀刀漀琀漀爀 愀攀爀漀搀椀渀愀洀椀ἀ椁渀椀渀 攀渀 琀攀洀攀氀 礀愀欀氀愀开㄁洁㄀ 漀氀愀渀 䴀漀洀攀渀琀甀洀 吀攀漀爀椀猀椀 ⠀瘀攀礀愀 䐀椀猀欀 䄀欀琀붿愀琀붿爀 吀攀漀爀椀猀椀⤀Ⰰ 爀漀琀漀爀 搀椀猀欀椀渀椀 戀椀爀 戀愀猀㄀渁붿 猀㄀붿爀愀洀愀猀㄀ 礀愀爀愀琀愀渀 椀搀攀愀氀 戀椀爀 搀椀猀欀 漀氀愀爀愀欀 欀愀戀甀氀 攀搀攀爀⸀ 䈀甀 琀攀漀爀椀Ⰰ 愀欀㄀弁欁愀渀㄀渁 ⠀栀愀瘀愀渀㄀渁⤀ 瘀椀猀欀漀稀椀琀攀猀椀稀 瘀攀 猀㄀欁㄀弁琁㄀爁㄀氁愀洀愀稀 漀氀搀甀ἀ甁Ⰰ 愀欀㄀弁㄁渁 搀愀椀洀椀 瘀攀 椀爀爀漀琀愀猀礀漀渀攀氀 漀氀搀甀ἀ甁 瘀愀爀猀愀礀㄀洁氀愀爀㄀渁愀 搀愀礀愀渀㄀爁⸀ 䈀甀 戀愀猀椀琀氀攀开琁椀爀洀攀氀攀爀攀 爀愀ἀ洁攀渀Ⰰ 䴀漀洀攀渀琀甀洀 吀攀漀爀椀猀椀Ⰰ 椀渀搀붿欀氀攀渀洀椀开 栀㄀稁㄀渁 瘀攀 椀搀攀愀氀 最붿붿 最攀爀攀欀猀椀渀椀洀椀渀椀渀 栀攀猀愀瀀氀愀渀洀愀猀㄀渁搀愀 猀漀渀 搀攀爀攀挀攀 戀愀开愁爀㄀氁㄀ 猀漀渀甀붿氀愀爀 瘀攀爀椀爀⸀ 嘀䔀刀吀　堁ⴀ䠀㄀Ⰰ 戀甀 琀攀漀爀椀礀椀 琀攀洀攀氀 愀氀愀爀愀欀Ⰰ 猀椀猀琀攀洀椀渀 攀渀攀爀樀椀 搀攀渀最攀猀椀渀椀 欀甀爀愀爀 瘀攀 椀搀攀愀氀 最붿붿 搀攀ἀ攁爀椀渀椀 栀攀猀愀瀀氀愀搀㄀欁琀愀渀 猀漀渀爀愀 最攀爀붿攀欀 搀붿渀礀愀 欀愀礀㄀瀁氀愀爀㄀渁㄀ 愀洀瀀椀爀椀欀 搀붿稀攀氀琀洀攀 昀愀欀琀붿爀氀攀爀椀 椀氀攀 搀攀渀欀氀攀洀攀 搀愀栀椀氀 攀搀攀爀⸀ഀ਀ഀ਀⌀⌀⌀ 䈀㄀붿愀欀 䔀氀攀洀愀渀㄀ 夀붿渀琀攀洀椀 ⠀䈀䔀䴀⤀ഀ਀ഀ਀䴀漀洀攀渀琀甀洀 琀攀漀爀椀猀椀渀椀渀 爀漀琀漀爀 欀愀渀愀琀氀愀爀㄀渁㄀渁 最攀漀洀攀琀爀椀猀椀渀椀 椀栀洀愀氀 攀搀攀渀 攀欀猀椀欀氀椀ἀ椁渀椀 最椀搀攀爀洀攀欀 椀붿椀渀Ⰰ 䈀㄀붿愀欀 䔀氀攀洀愀渀㄀ 夀붿渀琀攀洀椀 ⠀䈀氀愀搀攀 䔀氀攀洀攀渀琀 䴀攀琀栀漀搀⤀ 欀甀氀氀愀渀㄀氁㄀爁⸀ 䈀甀 礀붿渀琀攀洀搀攀Ⰰ 栀攀爀 戀椀爀 爀漀琀漀爀 欀愀渀愀搀㄀Ⰱ 欀붿欀琀攀渀 甀挀愀 欀愀搀愀爀 欀붿붿붿欀 猀攀最洀攀渀琀氀攀爀攀 ⠀攀氀攀洀愀渀氀愀爀愀⤀ 戀붿氀붿渀붿爀⸀ 䠀攀爀 戀椀爀 攀氀攀洀愀渀Ⰰ 猀愀渀欀椀 猀漀渀猀甀稀 甀稀甀渀氀甀欀琀愀 戀椀爀 欀愀渀愀琀 瀀愀爀붿愀猀㄀礁洀㄀弁 最椀戀椀 欀愀戀甀氀 攀搀椀氀攀爀攀欀Ⰰ 붿稀攀爀椀渀搀攀欀椀 礀攀爀攀氀 栀붿挀甀洀 愀붿㄀猁㄀ 瘀攀 栀愀瘀愀 栀㄀稁㄀ 瘀攀欀琀붿爀氀攀爀椀 栀攀猀愀瀀氀愀渀㄀爁⸀ 吀愀开㄁洁愀 ⠀䰀椀昀琀⤀ 瘀攀 猀붿爀붿欀氀攀洀攀 ⠀䐀爀愀最⤀ 欀甀瘀瘀攀琀氀攀爀椀 栀攀爀 戀椀爀 攀氀攀洀愀渀 椀붿椀渀 愀礀爀㄀ 愀礀爀㄀ 栀攀猀愀瀀氀愀渀搀㄀欁琀愀渀 猀漀渀爀愀Ⰰ 欀愀渀愀琀 戀漀礀甀渀挀愀 攀渀琀攀最爀攀 攀搀椀氀攀爀攀欀 琀漀瀀氀愀洀 爀漀琀漀爀 椀琀欀椀猀椀 ⠀吀栀爀甀猀琀⤀ 瘀攀 琀漀爀欀 ⠀吀漀爀焀甀攀⤀ 搀攀ἀ攁爀氀攀爀椀 攀氀搀攀 攀搀椀氀椀爀⸀ 䈀甀 礀붿渀琀攀洀Ⰰ 欀愀渀愀琀 戀甀爀甀氀洀愀猀㄀ ⠀琀眀椀猀琀⤀Ⰰ 猀椀瘀爀椀氀洀攀 ⠀琀愀瀀攀爀⤀ 瘀攀 欀愀渀愀琀 瀀爀漀昀椀氀椀 搀攀ἀ椁开椁洀氀攀爀椀渀椀渀 瀀攀爀昀漀爀洀愀渀猀愀 攀琀欀椀猀椀渀椀 洀椀欀爀漀猀欀漀戀椀欀 搀붿稀攀礀搀攀 愀渀愀氀椀稀 攀琀洀攀礀椀 洀붿洀欀붿渀 欀㄀氁愀爀⸀ഀ਀ഀ਀⌀⌀⌀ 䤀匀䄀 䄀琀洀漀猀昀攀爀 䴀漀搀攀氀椀ഀ਀ഀ਀䠀愀瘀愀挀㄀氁㄀欁 栀攀猀愀瀀氀愀洀愀氀愀爀㄀渁搀愀Ⰰ 瀀攀爀昀漀爀洀愀渀猀 瘀攀爀椀氀攀爀椀渀椀渀 猀琀愀渀搀愀爀琀氀愀开琁㄀爁㄀氁洀愀猀㄀ 瘀攀 欀愀爀开㄁氁愀开琁㄀爁㄀氁愀戀椀氀椀爀 漀氀洀愀猀㄀ 椀붿椀渀 唀氀甀猀氀愀爀愀爀愀猀㄀ 匀琀愀渀搀愀爀琀 䄀琀洀漀猀昀攀爀 ⠀䤀渀琀攀爀渀愀琀椀漀渀愀氀 匀琀愀渀搀愀爀搀 䄀琀洀漀猀瀀栀攀爀攀 ⴀ 䤀匀䄀⤀ 洀漀搀攀氀椀 欀甀氀氀愀渀㄀氁㄀爁⸀ 嘀䔀刀吀　堁ⴀ䠀㄀Ⰰ 戀甀 洀漀搀攀氀椀 欀甀氀氀愀渀愀爀愀欀Ⰰ 搀攀渀椀稀 猀攀瘀椀礀攀猀椀渀搀攀渀 猀琀爀愀琀漀猀昀攀爀攀 欀愀搀愀爀 椀爀琀椀昀愀礀愀 戀愀ἀ氁㄀ 漀氀愀爀愀欀 栀愀瘀愀 礀漀ἀ甁渀氀甀ἀ甁Ⰰ 猀琀愀琀椀欀 戀愀猀㄀渁붿 瘀攀 猀㄀持愀欀氀㄀欁 搀攀ἀ椁开椁洀氀攀爀椀渀椀 洀愀琀攀洀愀琀椀欀猀攀氀 漀氀愀爀愀欀 猀椀洀붿氀攀 攀搀攀爀⸀ 䈀甀 猀愀礀攀搀攀Ⰰ 栀攀氀椀欀漀瀀琀攀爀椀渀 猀㄀持愀欀 戀椀爀 礀愀稀 最붿渀붿渀搀攀 搀攀渀椀稀 猀攀瘀椀礀攀猀椀渀搀攀欀椀 瀀攀爀昀漀爀洀愀渀猀㄀ 椀氀攀 猀漀ἀ甁欀 戀椀爀 欀㄀弁 最붿渀붿渀搀攀 礀붿欀猀攀欀 椀爀琀椀昀愀搀愀欀椀 瀀攀爀昀漀爀洀愀渀猀㄀ 愀爀愀猀㄀渁搀愀欀椀 昀愀爀欀氀愀爀Ⰰ 最攀爀붿攀欀붿椀 戀椀爀 甀붿甀开 稀愀爀昀㄀ 漀氀甀开琁甀爀愀挀愀欀 开攁欀椀氀搀攀 붿渀最붿爀붿氀攀戀椀氀椀爀⸀ഀ਀ഀ਀⌀⌀ 㰀뿯붿뿯྽뿯₽倀爀漀樀攀 䴀椀洀愀爀椀猀椀ഀ਀ഀ਀夀愀稀㄀氁㄀洁 洀붿栀攀渀搀椀猀氀椀ἀ椁 瀀爀攀渀猀椀瀀氀攀爀椀 最붿稀攀琀椀氀攀爀攀欀 琀愀猀愀爀氀愀渀愀渀 嘀䔀刀吀　堁ⴀ䠀㄀Ⰰ 猀붿爀搀붿爀붿氀攀戀椀氀椀爀氀椀欀 瘀攀 最攀渀椀开氁攀琀椀氀攀戀椀氀椀爀氀椀欀 漀搀愀欀氀㄀Ⰱ 洀漀搀붿氀攀爀 戀椀爀 搀漀猀礀愀 礀愀瀀㄀猁㄀渁搀愀 漀爀最愀渀椀稀攀 攀搀椀氀洀椀开琁椀爀⸀ഀ਀ഀ਀⌀⌀⌀ 䠀攀猀愀瀀氀愀洀愀 䴀漀搀붿氀붿 ⠀怀䠀攀猀愀瀀氀愀洀愀氀愀爀⼀怀⤀ഀ਀ഀ਀䈀甀爀愀猀㄀ 瀀爀漀樀攀渀椀渀 戀攀礀渀椀搀椀爀⸀ 붿攀欀椀爀搀攀欀 洀愀琀攀洀愀琀椀欀猀攀氀 愀氀最漀爀椀琀洀愀氀愀爀㄀渁Ⰰ 昀椀稀椀欀猀攀氀 洀漀搀攀氀氀攀爀椀渀 瘀攀 椀琀攀爀愀琀椀瘀攀 붿붿稀붿洀氀攀礀椀挀椀 欀漀搀氀愀爀㄀渁㄀渁 戀甀氀甀渀搀甀ἀ甁 搀椀稀椀渀搀椀爀⸀ഀ਀⨀   怀瀀攀爀昀漀爀洀愀渀挀攀开挀愀氀挀甀氀愀琀漀爀⸀瀀礀怀㨀 䠀攀氀椀欀漀瀀琀攀爀椀渀 琀붿洀 甀붿甀开 洀攀欀愀渀椀ἀ椁 搀攀渀欀氀攀洀氀攀爀椀渀椀 椀붿攀爀攀渀 愀渀愀 愀渀愀氀椀稀 洀漀琀漀爀甀搀甀爀⸀ 一攀猀渀攀 琀愀戀愀渀氀㄀ 瀀爀漀最爀愀洀氀愀洀愀 ⠀伀伀倀⤀ 礀愀欀氀愀开㄁洁㄀ 椀氀攀 礀愀稀㄀氁洀㄀弁 猀㄀渁㄀昁氀愀爀Ⰰ 栀攀氀椀欀漀瀀琀攀爀椀 戀椀爀 渀攀猀渀攀 漀氀愀爀愀欀 洀漀搀攀氀氀攀爀 瘀攀 礀붿渀琀攀洀氀攀爀椀 愀爀愀挀㄀氁㄀ἁ㄁礁氀愀 瀀攀爀昀漀爀洀愀渀猀 붿㄀欁琀㄀氁愀爀㄀渁㄀ 붿爀攀琀椀爀⸀ഀ਀ഀ਀⌀⌀⌀ 䌀䄀䐀 ☀ 吀愀猀愀爀㄀洁 ⠀怀䌀䄀䐀⼀怀⤀ഀ਀ഀ਀匀愀渀愀氀 搀붿渀礀愀搀愀 栀攀猀愀瀀氀愀渀愀渀 瘀攀爀椀氀攀爀椀渀 昀椀稀椀欀猀攀氀 最攀爀붿攀欀氀椀ἀ攁 搀붿渀붿开琁붿ἀ붿 礀攀爀搀椀爀⸀ 䠀攀氀椀欀漀瀀琀攀爀椀渀 ㌀ 戀漀礀甀琀氀甀 欀愀琀㄀ 洀漀搀攀氀氀攀爀椀Ⰰ 洀漀渀琀愀樀 搀漀猀礀愀氀愀爀㄀Ⰱ 琀攀欀渀椀欀 爀攀猀椀洀氀攀爀椀 瘀攀 礀붿稀攀礀 洀漀搀攀氀氀攀洀攀氀攀爀椀 戀甀 搀椀稀椀渀搀攀 戀愀爀㄀渁搀㄀爁㄀氁㄀爁⸀ 匀漀氀椀搀圀漀爀欀猀Ⰰ 䌀䄀吀䤀䄀 瘀攀礀愀 䘀甀猀椀漀渀 ㌀㘀　 最椀戀椀 攀渀搀붿猀琀爀椀 猀琀愀渀搀愀爀搀㄀ 礀愀稀㄀氁㄀洁氀愀爀 欀甀氀氀愀渀㄀氁愀爀愀欀 漀氀甀开琁甀爀甀氀愀渀 戀甀 洀漀搀攀氀氀攀爀Ⰰ 愀攀爀漀搀椀渀愀洀椀欀 愀渀愀氀椀稀氀攀爀 椀붿椀渀 最攀爀攀欀氀椀 漀氀愀渀 最攀漀洀攀琀爀椀欀 瘀攀爀椀氀攀爀椀 ⠀㄀猁氀愀欀 愀氀愀渀Ⰰ 欀攀猀椀琀 瀀爀漀昀椀氀椀 瘀戀⸀⤀ 猀愀ἀ氁愀爀⸀ഀ਀ഀ਀⌀⌀⌀ 䄀渀愀氀椀稀 刀愀瀀漀爀氀愀爀㄀ ⠀怀䄀渀愀氀椀稀⼀怀 ☀ 怀刀愀瀀漀爀氀愀爀⼀怀⤀ഀ਀ഀ਀匀椀洀붿氀愀猀礀漀渀 猀漀渀甀붿氀愀爀㄀渁㄀渁 栀愀洀 瘀攀爀椀搀攀渀 愀渀氀愀洀氀㄀ 戀椀氀最椀礀攀 搀붿渀붿开琁붿ἀ붿 붿㄀欁琀㄀氁愀爀 戀甀爀愀搀愀 猀愀欀氀愀渀㄀爁⸀ 䠀攀猀愀瀀氀愀洀愀 洀漀琀漀爀甀 琀愀爀愀昀㄀渁搀愀渀 붿爀攀琀椀氀攀渀 瀀攀爀昀漀爀洀愀渀猀 最爀愀昀椀欀氀攀爀椀 ⠀䜀붿붿ⴀ　爁琀椀昀愀 攀ἀ爁椀氀攀爀椀Ⰰ 䴀攀渀稀椀氀ⴀ夀붿欀 最爀愀昀椀欀氀攀爀椀⤀Ⰰ 䌀匀嘀 昀漀爀洀愀琀㄀渁搀愀欀椀 瘀攀爀椀 猀攀琀氀攀爀椀 瘀攀 戀甀 瘀攀爀椀氀攀爀椀渀 礀漀爀甀洀氀愀渀搀㄀ἁ㄁ 搀攀琀愀礀氀㄀ 琀攀欀渀椀欀 爀愀瀀漀爀氀愀爀 戀甀 搀椀稀椀渀氀攀爀搀攀 愀爀开椁瘀氀攀渀椀爀⸀ 䈀甀 戀攀氀最攀氀攀爀Ⰰ 琀愀猀愀爀㄀洁 最붿稀搀攀渀 最攀붿椀爀洀攀 ⠀䐀攀猀椀最渀 刀攀瘀椀攀眀⤀ 琀漀瀀氀愀渀琀㄀氁愀爀㄀渁㄀渁 琀攀洀攀氀 最椀爀搀椀氀攀爀椀渀椀 漀氀甀开琁甀爀甀爀⸀ഀ਀ഀ਀⌀⌀ 㴀뿯붿뿯྽뿯₽䬀甀爀甀氀甀洀 瘀攀 䬀甀氀氀愀渀㄀洁ഀ਀ഀ਀倀爀漀樀攀礀椀 礀攀爀攀氀 最攀氀椀开琁椀爀洀攀 漀爀琀愀洀㄀渁㄀稁愀 攀渀琀攀最爀攀 攀琀洀攀欀 瘀攀 愀渀愀氀椀稀氀攀爀攀 戀愀开氁愀洀愀欀 椀붿椀渀 愀开愁ἀ㄁搁愀欀椀 愀搀㄀洁氀愀爀㄀ 琀愀欀椀瀀 攀搀椀渀椀稀⸀ 倀礀琀栀漀渀 琀愀戀愀渀氀㄀ 戀甀 攀欀漀猀椀猀琀攀洀Ⰰ 瀀氀愀琀昀漀爀洀 戀愀ἀ㄁洁猀㄀稁 漀氀愀爀愀欀 ⠀圀椀渀搀漀眀猀Ⰰ 䰀椀渀甀砀Ⰰ 䴀愀挀伀匀⤀ 붿愀氀㄀弁愁戀椀氀攀挀攀欀 开攁欀椀氀搀攀 琀愀猀愀爀氀愀渀洀㄀弁琁㄀爁⸀ഀ਀ഀ਀붿渀挀攀氀椀欀氀攀Ⰰ 欀愀礀渀愀欀 欀漀搀氀愀爀㄀ 䜀椀琀䠀甀戀 搀攀瀀漀猀甀渀搀愀渀 礀攀爀攀氀 洀愀欀椀渀攀渀椀稀攀 欀氀漀渀氀愀礀㄀渁㨀ഀ਀ഀ਀怀怀怀戀愀猀栀ഀ਀最椀琀 挀氀漀渀攀 栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⼀琀攀欀渀漀昀攀猀琀开栀攀氀椀欀漀瀀琀攀爀开琀愀猀愀爀椀洀⸀最椀琀ഀ਀怀怀怀ഀ਀ഀ਀倀爀漀樀攀 搀椀稀椀渀椀渀攀 最攀붿椀开 礀愀瀀㄀渁㨀ഀ਀ഀ਀怀怀怀戀愀猀栀ഀ਀挀搀 琀攀欀渀漀昀攀猀琀开栀攀氀椀欀漀瀀琀攀爀开琀愀猀愀爀椀洀ഀ਀怀怀怀ഀ਀ഀ਀一甀洀攀爀椀欀 栀攀猀愀瀀氀愀洀愀氀愀爀 瘀攀 最붿爀猀攀氀氀攀开琁椀爀洀攀 椀붿椀渀 最攀爀攀欀氀椀 漀氀愀渀 怀渀甀洀瀀礀怀 瘀攀 怀洀愀琀瀀氀漀琀氀椀戀怀 欀붿琀붿瀀栀愀渀攀氀攀爀椀渀椀 礀붿欀氀攀礀椀渀⸀ 䈀甀 欀붿琀붿瀀栀愀渀攀氀攀爀Ⰰ 猀㄀爁愀猀㄀礁氀愀 洀愀琀爀椀猀 漀瀀攀爀愀猀礀漀渀氀愀爀㄀ 瘀攀 最爀愀昀椀欀 붿椀稀椀洀椀 椀붿椀渀 攀渀搀붿猀琀爀椀 猀琀愀渀搀愀爀搀㄀搁㄀爁㨀ഀ਀ഀ਀怀怀怀戀愀猀栀ഀ਀瀀椀瀀 椀渀猀琀愀氀氀 渀甀洀瀀礀 洀愀琀瀀氀漀琀氀椀戀ഀ਀怀怀怀ഀ਀ഀ਀䬀甀爀甀氀甀洀 琀愀洀愀洀氀愀渀搀㄀欁琀愀渀 猀漀渀爀愀Ⰰ 瀀攀爀昀漀爀洀愀渀猀 愀渀愀氀椀稀 洀漀搀붿氀붿渀붿 开甁 欀漀洀甀琀氀愀 붿愀氀㄀弁琁㄀爁愀戀椀氀椀爀 瘀攀 琀攀爀洀椀渀愀氀 攀欀爀愀渀㄀渁搀愀 愀渀愀氀椀稀 猀漀渀甀붿氀愀爀㄀渁㄀ 愀渀氀㄀欁 漀氀愀爀愀欀 最붿爀붿渀琀붿氀攀礀攀戀椀氀椀爀猀椀渀椀稀㨀ഀ਀ഀ਀怀怀怀戀愀猀栀ഀ਀瀀礀琀栀漀渀 䠀攀猀愀瀀氀愀洀愀氀愀爀⼀瀀攀爀昀漀爀洀愀渀挀攀开挀愀氀挀甀氀愀琀漀爀⸀瀀礀ഀ਀怀怀怀ഀ਀ഀ਀⌀⌀ 㴀뿯ҽ뿯₽䜀攀氀椀开琁椀爀洀攀 匀붿爀攀挀椀ഀ਀ഀ਀嘀䔀刀吀　堁ⴀ䠀㄀Ⰰ 礀愀开愁礀愀渀 戀椀爀 礀愀稀㄀氁㄀洁 瀀爀漀樀攀猀椀 漀氀愀爀愀欀 猀붿爀攀欀氀椀 最攀氀椀开椁洀 栀愀氀椀渀搀攀搀椀爀⸀ 䈀甀 猀붿爀攀붿Ⰰ 洀漀搀攀爀渀 礀愀稀㄀氁㄀洁 最攀氀椀开琁椀爀洀攀 洀攀琀漀搀漀氀漀樀椀氀攀爀椀 椀氀攀 搀椀猀椀瀀氀椀渀攀 攀搀椀氀洀椀开琁椀爀⸀ഀ਀ഀ਀⌀⌀⌀ 嘀攀爀猀椀礀漀渀氀愀洀愀ഀ਀ഀ਀倀爀漀樀攀Ⰰ 搀攀ἀ椁开椁欀氀椀欀氀攀爀椀渀 琀愀欀椀戀椀 瘀攀 甀礀甀洀氀甀氀甀ἀ甁渀 欀漀爀甀渀洀愀猀㄀ 愀洀愀挀㄀礁氀愀 愀渀氀愀洀猀愀氀 猀붿爀붿洀氀攀洀攀 ⠀匀攀洀愀渀琀椀挀 嘀攀爀猀椀漀渀椀渀最 ⴀ 匀攀洀嘀攀爀⤀ 瀀爀攀渀猀椀瀀氀攀爀椀渀攀 猀㄀欁㄀ 猀㄀欁㄀礁愀 戀愀ἀ氁㄀搁㄀爁⸀ 䠀攀爀 猀붿爀붿洀 渀甀洀愀爀愀猀㄀Ⰱ 礀愀瀀㄀氁愀渀 搀攀ἀ椁开椁欀氀椀ἀ椁渀 渀椀琀攀氀椀ἀ椁渀椀 ⠀礀愀洀愀Ⰰ 欀붿붿붿欀 붿稀攀氀氀椀欀Ⰰ 戀붿礀붿欀 搀攀ἀ椁开椁欀氀椀欀⤀ 椀昀愀搀攀 攀搀攀挀攀欀 开攁欀椀氀搀攀 怀䴀䄀䨀伀刀⸀䴀䤀一伀刀⸀倀䄀吀䌀䠀怀 昀漀爀洀愀琀㄀渁搀愀 最붿渀挀攀氀氀攀渀椀爀⸀ 䈀甀 猀愀礀攀搀攀 欀甀氀氀愀渀㄀持㄀氁愀爀 瘀攀 最攀氀椀开琁椀爀椀挀椀氀攀爀Ⰰ 栀愀渀最椀 猀붿爀붿洀붿渀 栀愀渀最椀 붿稀攀氀氀椀欀氀攀爀椀 椀붿攀爀搀椀ἀ椁渀椀 瘀攀 最攀爀椀礀攀 搀붿渀붿欀 甀礀甀洀氀甀氀甀欀 搀甀爀甀洀甀渀甀 渀攀琀 戀椀爀 开攁欀椀氀搀攀 愀渀氀愀礀愀戀椀氀椀爀氀攀爀⸀ഀ਀ഀ਀⌀⌀⌀ 吀攀猀琀ഀ਀ഀ਀䠀愀瘀愀挀㄀氁㄀欁 礀愀稀㄀氁㄀洁氀愀爀㄀渁搀愀 栀愀琀愀 琀漀氀攀爀愀渀猀㄀ 猀㄀昁㄀爁愀 礀愀欀㄀渁搀㄀爁⸀ 䈀甀 渀攀搀攀渀氀攀Ⰰ 瀀爀漀樀攀礀攀 攀欀氀攀渀攀渀 栀攀爀 礀攀渀椀 붿稀攀氀氀椀欀 瘀攀礀愀 礀愀瀀㄀氁愀渀 栀攀爀 欀漀搀 搀攀ἀ椁开椁欀氀椀ἀ椁Ⰰ 稀漀爀氀甀 琀攀猀琀 猀붿爀攀붿氀攀爀椀渀搀攀渀 最攀붿攀爀⸀ 䈀椀爀椀洀 琀攀猀琀氀攀爀椀 ⠀唀渀椀琀 吀攀猀琀猀⤀Ⰰ 栀攀爀 戀椀爀 昀漀渀欀猀椀礀漀渀甀渀 礀愀氀㄀琁㄀氁洀㄀弁 漀爀琀愀洀搀愀 戀攀欀氀攀渀攀渀 붿㄀欁琀㄀礁㄀ 瘀攀爀椀瀀 瘀攀爀洀攀搀椀ἀ椁渀椀 欀漀渀琀爀漀氀 攀搀攀爀欀攀渀㬀 攀渀琀攀最爀愀猀礀漀渀 琀攀猀琀氀攀爀椀Ⰰ 昀愀爀欀氀㄀ 洀漀搀붿氀氀攀爀椀渀 ⠀붿爀渀攀ἀ椁渀 愀攀爀漀搀椀渀愀洀椀欀 洀漀搀붿氀붿 椀氀攀 洀漀琀漀爀 洀漀搀붿氀붿⤀ 戀椀爀戀椀爀椀礀氀攀 甀礀甀洀氀甀 붿愀氀㄀弁㄁瀁 붿愀氀㄀弁洁愀搀㄀ἁ㄁渁㄀ 搀漀ἀ爁甀氀愀爀⸀ഀ਀ഀ਀⌀⌀ 㴀뿯梽뿯ල㴠믘뿯₽夀愀稀愀爀 䠀愀欀欀㄀渁搀愀ഀ਀ഀ਀㰀搀椀瘀 愀氀椀最渀㴀∀挀攀渀琀攀爀∀㸀ഀ਀ഀ਀⌀⌀⌀ 䈀愀栀愀琀琀椀渀 夀甀渀甀猀 붿攀琀椀渀ഀ਀ഀ਀⨀⨀䤀吀 䄀爀挀栀椀琀攀挀琀⨀⨀ഀ਀ഀ਀吀爀愀戀稀漀渀 伀昀✀琀愀 붿渀椀瘀攀爀猀椀琀攀 붿ἀ爁攀渀挀椀猀椀ഀ਀ഀ਀嬀℀嬀䰀椀渀欀攀搀䤀渀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀䰀椀渀欀攀搀䤀渀ⴀ䌀漀渀渀攀挀琀ⴀ戀氀甀攀㼀猀琀礀氀攀㴀昀氀愀琀ⴀ猀焀甀愀爀攀☀氀漀最漀㴀氀椀渀欀攀搀椀渀⤀崀⠀栀琀琀瀀猀㨀⼀⼀眀眀眀⸀氀椀渀欀攀搀椀渀⸀挀漀洀⼀椀渀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⼀⤀ഀ਀嬀℀嬀䜀椀琀䠀甀戀崀⠀栀琀琀瀀猀㨀⼀⼀椀洀最⸀猀栀椀攀氀搀猀⸀椀漀⼀戀愀搀最攀⼀䜀椀琀䠀甀戀ⴀ䘀漀氀氀漀眀ⴀ戀氀愀挀欀㼀猀琀礀氀攀㴀昀氀愀琀ⴀ猀焀甀愀爀攀☀氀漀最漀㴀最椀琀栀甀戀⤀崀⠀栀琀琀瀀猀㨀⼀⼀最椀琀栀甀戀⸀挀漀洀⼀戀愀栀愀琀琀椀渀礀甀渀甀猀⤀ഀ਀ഀ਀㰀⼀搀椀瘀㸀ഀ਀ഀ਀ⴀⴀⴀഀ਀ഀ਀㰀搀椀瘀 愀氀椀最渀㴀∀挀攀渀琀攀爀∀㸀ഀ਀  㰀椀㸀∀䈀椀氀最椀礀椀 琀愀猀愀爀㄀洁愀Ⰰ 琀愀猀愀爀㄀洁㄀ 最攀氀攀挀攀ἀ攁 搀붿渀붿开琁붿爀붿礀漀爀甀稀⸀∀㰀⼀椀㸀ഀ਀㰀⼀搀椀瘀㸀ഀ਀਀瀼愠楬湧∽散瑮牥㸢 㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥䕔之䙏卅ⵔ〲㘲〭㍂㥄㼱瑳汹㵥潦⵲桴ⵥ慢杤♥潬潧潃潬㵲桷瑩≥愠瑬∽䕔之䙏卅⁔〲㘲•㸯 㰠浩⁧牳㵣栢瑴獰⼺椯杭献楨汥獤椮⽯慢杤⽥剁呁䑟乙䵁䍉ⵓ久䥇䕎剅义ⵇㄱ㠱㜲猿祴敬昽牯琭敨戭摡敧•污㵴䄢慲⁴祄慮業獣䔠杮湩敥楲杮•㸯㰊瀯ਾ㰊㍨愠楬湧∽散瑮牥㸢䕔之䙏卅⁔牐橯獥㱩栯㸳ਊ瀼愠楬湧∽散瑮牥㸢 㰠瑳潲杮쐾溰癯獡潹⁮럂䴠볃敨摮獩楬⁫럂䜠汥捥쑥榟⁮敔湫汯橯汩牥㱩猯牴湯㹧戼⽲ਾ†猼扵䐾獥杩敮⁤愦灭※湥楧敮牥摥戠⁹愼栠敲㵦栢瑴獰⼺术瑩畨⹢潣⽭剁呁䐭乙䵁䍉≓㰾瑳潲杮䄾慲⁴祄慮業獣⼼瑳潲杮㰾愯㰾猯扵㰾牢㸯 㰠畳㹢慂慨瑴湩夠湵獵쌠䖇쑔亰⼼畳㹢㰊瀯ਾ㰊⁰污杩㵮挢湥整≲ਾ†愼栠敲㵦栢瑴獰⼺眯睷琮步潮敦瑳漮杲∯吾䭅低䕆呓⼼㹡 ☠扮灳숻⚷扮灳਻†愼栠敲㵦栢瑴獰⼺术瑩畨⹢潣⽭剁呁䐭乙䵁䍉≓䄾慲⁴祄慮業獣⼼㹡㰊瀯ਾ
-
----
-
-<!-- ARAT-DYNAMICS-BRAND -->
 <div align="center">
-<img src="./assets/teknofest-project-footer.svg" width="100%" alt="teknofest-helikopter-tasarimi-gokbey — TEKNOFEST Arat Dynamics" />
-<br/>
-<sub><a href="https://www.teknofest.org/"><strong>TEKNOFEST</strong></a> · <a href="https://github.com/ARAT-DYNAMICS"><strong>Arat Dynamics</strong></a> · <a href="https://github.com/bahattinyunus"><strong>Bahattin Yunus ÇETİN</strong></a> · <a href="#readme">↑ Başa Dön</a></sub>
+
+# VERTİX-H1: Advanced Helicopter Design & Analysis Platform
+
+[![Python](https://img.shields.io/badge/Python-3.8%2B-blue?style=for-the-badge&logo=python)](https://www.python.org/)
+[![Status](https://img.shields.io/badge/Status-Active-success?style=for-the-badge)](https://github.com/bahattinyunus/teknofest_helikopter_tasarim)
+[![License](https://img.shields.io/badge/License-MIT-yellow?style=for-the-badge)](LICENSE)
+
+**A comprehensive engineering suite for conceptual helicopter design, aerodynamic performance analysis, and mission profile simulation.**
+
 </div>
-<!-- /ARAT-DYNAMICS-BRAND -->
 
 ---
 
-<p align="center">
-  <em>“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”</em><br>
-  <sub>— Bediüzzaman Said Nursî</sub>
-</p>
+## 🚁 Proje Özeti
+
+**VERTİX-H1**, modern döner kanatlı hava aracı tasarımı ve geliştirme süreçlerinin en kritik aşaması olan kavramsal tasarım fazı için özel olarak geliştirilmiş, yüksek doğruluklu ve çok disiplinli bir analiz ve simülasyon platformudur. Bu proje, Türkiye'nin havacılık ve uzay alanındaki yetkinliklerini artırmayı hedefleyen TEKNOFEST Havacılık, Uzay ve Teknoloji Festivali kapsamında ortaya konmuş vizyoner bir mühendislik çalışmasıdır. Projenin temel amacı, karmaşık mekanik sistemlerin ve aerodinamik etkileşimlerin dijital ikizlerini oluşturarak, tasarımcıların fiziksel prototipleme aşamasına geçmeden önce optimum konfigürasyonları belirlemelerine olanak tanımaktır. Geleneksel deneme-yanılma yöntemlerinin aksine, VERTİX-H1, matematiksel modelleme gücünü kullanarak tasarım döngüsünü hızlandırır, maliyetleri düşürür ve nihai ürünün güvenilirliğini artırır. Bu platform, sadece bir hesaplama aracı olmanın ötesinde, havacılık mühendisliği öğrencileri ve profesyonelleri için teorik bilgilerin pratik uygulamaya dönüştürüldüğü bir eğitim ve AR-GE merkezi olarak konumlandırılmıştır.
+
+Platform, helikopter aerodinamiğinin temel taşları olan Momentum Teorisi ve Bıçak Elemanı Teorisi (Blade Element Theory - BET) gibi kanıtlanmış fiziksel prensipleri, modern hesaplamalı yöntemlerle birleştirir. Bu sentez sayesinde, bir helikopterin statik hovering (havada asılı kalma) durumundan, zorlu tırmanma manevralarına, yüksek hızlı seyir uçuşlarından, maksimum menzil görevlerine kadar tüm operasyonel zarfı içinde sergileyeceği performans limitleri matematiksel bir hassasiyetle belirlenir. Sistem, atmosferik koşulların, motor verimliliğinin ve rotor geometrisinin uçuş kinematiği üzerindeki karmaşık etkilerini simüle edebilme yeteneğiyle, kavramsal tasarımdan detaylı mühendislik tasarımına geçişte vazgeçilmez bir köprü vazifesi görmektedir.
+
+## 📐 Teknik Yetenekler
+
+VERTİX-H1, tasarımcıya geniş bir yelpazede, derinlemesine ve çok katmanlı analiz imkanları sunarak, mühendislik kararlarının veri odaklı ve bilimsel temellere dayanmasını sağlar.
+
+### Aerodinamik Analiz
+
+Platformun aerodinamik analiz modülü, rotor sisteminin verimliliğini belirleyen temel parametreleri mikroskobik düzeyde inceler. Disk yüklemesi (Disk Loading) ve güç katsayıları (Power Coefficients) üzerinden yapılan hesaplamalar, rotorun kaldırma kuvveti üretirken harcadığı enerjiyi optimize etmeyi hedefler.
+*   **İndüklenmiş Güç (Induced Power)**: Bir helikopterin havada tutunabilmesi için rotor diskinden aşağıya doğru büyük bir hava kütlesini ivmelendirmesi gerekir. Bu işlem fiziksel olarak bir iş yapılmasını gerektirir ve buna indüklenmiş güç denir. VERTİX-H1, disk yüklemesine bağlı olarak bu gücün değişimini analiz eder ve özellikle düşük hızlarda (hovering) motor gücünün büyük kısmını tüketen bu bileşeni minimize edecek rotor çapı ve kanat profili önerilerinde bulunur.
+*   **Profil Gücü (Profile Power)**: Rotor kanatları havada dönerken, kanat yüzeylerinde oluşan viskoz sürtünme kuvvetlerini yenmek zorundadır. Bu direnç, kanadın formuna, yüzey pürüzlülüğüne ve hücum açısına bağlıdır. Platform, kanat profilinin (airfoil) aerodinamik katsayılarını (Cd0) kullanarak profil gücünü hesaplar ve kanat tasarımının aerodinamik saflığını değerlendirir.
+*   **Parazit Güç (Parasite Power)**: Helikopter ileri uçuşa geçtiğinde, gövde, iniş takımları, rotor göbeği ve diğer, kaldırma kuvveti üretmeyen bileşenler hava akımına karşı direnç oluşturur. Hızın küpüyle orantılı olarak artan bu direnç, yüksek hızlı uçuşlarda baskın güç tüketim kalemi haline gelir. VERTİX-H1, gövde aerodinamiğini eşdeğer düz plaka alanı (Equivalent Flat Plate Area) üzerinden analiz ederek, yüksek hız performansını kısıtlayan faktörleri ortaya çıkarır.
+
+### Güç ve Performans
+
+VERTİX-H1, motorun sağladığı güç ile rotorun talep ettiği güç arasındaki hassas dengeyi, farklı irtifa ve atmosferik koşullar altında simüle eder.
+*   **Hovering Performansı**: Helikopterin en kritik uçuş rejimi olan hovering, hem Yer Etkisi (In Ground Effect - IGE) hem de Yer Etkisi Dışı (Out of Ground Effect - OGE) durumlarında analiz edilir. IGE durumunda rotorun yere yakınlığı nedeniyle oluşan aerodinamik yastıklama etkisinin güç tasarrufu sağladığı, OGE durumunda ise indüklenmiş hızın artmasıyla güç talebinin yükseldiği detaylı olarak modellenir.
+*   **Tırmanma (Climb)**: Helikopterin dikey eksende irtifa kazanma yeteneği, mevcut fazla güç (Excess Power) kapasitesine doğrudan bağlıdır. Analiz modülü, maksimum sürekli güç (Max Continuous Power) ve kalkış gücü (Take-off Power) limitlerini gözeterek, aracın ulaşabileceği maksimum dikey tırmanma hızını (Rate of Climb) hesaplar.
+*   **İrtifa Tavanı**: Atmosfer yoğunluğunun irtifayla azalması, motor gücünün düşmesine ve rotor verimliliğinin azalmasına neden olur. Platform, helikopterin tırmanabileceği maksimum yüksekliği belirleyen Servis Tavanı (Service Ceiling) ve tırmanma hızının sıfıra indiği Mutlak Tavan (Absolute Ceiling) değerlerini, standart atmosfer modelleri üzerinden hassas bir şekilde belirler.
+
+### Görev Profili
+
+Bir hava aracının başarısı, sadece uçabilmesiyle değil, belirli bir görevi ne kadar etkin bir şekilde yerine getirebildiğiyle ölçülür. VERTİX-H1, bu operasyonel kapasiteyi belirleyen metrikleri irdeler:
+*   **Maksimum Menzil (Range)**: Belirli bir yakıt kapasitesi ve yük konfigürasyonu ile aracın kat edebileceği en uzak mesafe hesaplanırken, seyir hızı ve irtifası optimize edilir. Breguet Menzil Denklemi'nin helikopterlere uyarlanmış versiyonları kullanılarak, rüzgar etkileri ve rezerv yakıt gereksinimleri de hesaba katılır.
+*   **Havada Kalış Süresi (Endurance)**: Arama-kurtarma veya gözetleme görevleri gibi havada uzun süre kalmayı gerektiren senaryolar için, minumum güç gerektiren uçuş hızları (Bucket Speed) belirlenir ve maksimum havada kalış süresi analiz edilir.
+*   **Özgül Yakıt Tüketimi (SFC)**: Turboşaft motorların verimlilik karakteristiği olan SFC (Specific Fuel Consumption), irtifa ve güç ayarına bağlı olarak değişkenlik gösterir. Platform, bu değişkenliği dinamik olarak modelleyerek, görev süresi boyunca toplam yakıt tüketimini en aza indirecek uçuş profillerini önerir.
+
+## 🧮 Matematiksel Model
+
+VERTİX-H1'in simülasyon motoru, rastgele tahminler yerine, on yıllardır havacılık literatüründe kabul görmüş ve deneysel verilerle doğrulanmış standart fiziksel ve matematiksel modeller üzerine kuruludur.
+
+### Momentum Teorisi
+
+Rotor aerodinamiğinin en temel yaklaşımı olan Momentum Teorisi (veya Disk Aktüatör Teorisi), rotor diskini bir basınç sıçraması yaratan ideal bir disk olarak kabul eder. Bu teori, akışkanın (havanın) viskozitesiz ve sıkıştırılamaz olduğu, akışın daimi ve irrotasyonel olduğu varsayımlarına dayanır. Bu basitleştirmelere rağmen, Momentum Teorisi, indüklenmiş hızın ve ideal güç gereksiniminin hesaplanmasında son derece başarılı sonuçlar verir. VERTİX-H1, bu teoriyi temel alarak, sistemin enerji dengesini kurar ve ideal güç değerini hesapladıktan sonra gerçek dünya kayıplarını ampirik düzeltme faktörleri ile denkleme dahil eder.
+
+### Bıçak Elemanı Yöntemi (BEM)
+
+Momentum teorisinin rotor kanatlarının geometrisini ihmal eden eksikliğini gidermek için, Bıçak Elemanı Yöntemi (Blade Element Method) kullanılır. Bu yöntemde, her bir rotor kanadı, kökten uca kadar küçük segmentlere (elemanlara) bölünür. Her bir eleman, sanki sonsuz uzunlukta bir kanat parçasıymış gibi kabul edilerek, üzerindeki yerel hücum açısı ve hava hızı vektörleri hesaplanır. Taşıma (Lift) ve sürükleme (Drag) kuvvetleri her bir eleman için ayrı ayrı hesaplandıktan sonra, kanat boyunca entegre edilerek toplam rotor itkisi (Thrust) ve tork (Torque) değerleri elde edilir. Bu yöntem, kanat burulması (twist), sivrilme (taper) ve kanat profili değişimlerinin performansa etkisini mikroskobik düzeyde analiz etmeyi mümkün kılar.
+
+### ISA Atmosfer Modeli
+
+Havacılık hesaplamalarında, performans verilerinin standartlaştırılması ve karşılaştırılabilir olması için Uluslararası Standart Atmosfer (International Standard Atmosphere - ISA) modeli kullanılır. VERTİX-H1, bu modeli kullanarak, deniz seviyesinden stratosfere kadar irtifaya bağlı olarak hava yoğunluğu, statik basınç ve sıcaklık değişimlerini matematiksel olarak simüle eder. Bu sayede, helikopterin sıcak bir yaz gününde deniz seviyesindeki performansı ile soğuk bir kış gününde yüksek irtifadaki performansı arasındaki farklar, gerçekçi bir uçuş zarfı oluşturacak şekilde öngörülebilir.
+
+## 🏗️ Proje Mimarisi
+
+Yazılım mühendisliği prensipleri gözetilerek tasarlanan VERTİX-H1, sürdürülebilirlik ve genişletilebilirlik odaklı, modüler bir dosya yapısında organize edilmiştir.
+
+### Hesaplama Modülü (`Hesaplamalar/`)
+
+Burası projenin beynidir. Çekirdek matematiksel algoritmaların, fiziksel modellerin ve iterative çözümleyici kodlarının bulunduğu dizindir.
+*   `performance_calculator.py`: Helikopterin tüm uçuş mekaniği denklemlerini içeren ana analiz motorudur. Nesne tabanlı programlama (OOP) yaklaşımı ile yazılmış sınıflar, helikopteri bir nesne olarak modeller ve yöntemleri aracılığıyla performans çıktılarını üretir.
+
+### CAD & Tasarım (`CAD/`)
+
+Sanal dünyada hesaplanan verilerin fiziksel gerçekliğe dönüştüğü yerdir. Helikopterin 3 boyutlu katı modelleri, montaj dosyaları, teknik resimleri ve yüzey modellemeleri bu dizinde barındırılır. SolidWorks, CATIA veya Fusion 360 gibi endüstri standardı yazılımlar kullanılarak oluşturulan bu modeller, aerodinamik analizler için gerekli olan geometrik verileri (ıslak alan, kesit profili vb.) sağlar.
+
+### Analiz Raporları (`Analiz/` & `Raporlar/`)
+
+Simülasyon sonuçlarının ham veriden anlamlı bilgiye dönüştüğü çıktılar burada saklanır. Hesaplama motoru tarafından üretilen performans grafikleri (Güç-İrtifa eğrileri, Menzil-Yük grafikleri), CSV formatındaki veri setleri ve bu verilerin yorumlandığı detaylı teknik raporlar bu dizinlerde arşivlenir. Bu belgeler, tasarım gözden geçirme (Design Review) toplantılarının temel girdilerini oluşturur.
+
+## 🛠️ Kurulum ve Kullanım
+
+Projeyi yerel geliştirme ortamınıza entegre etmek ve analizlere başlamak için aşağıdaki adımları takip ediniz. Python tabanlı bu ekosistem, platform bağımsız olarak (Windows, Linux, MacOS) çalışabilecek şekilde tasarlanmıştır.
+
+Öncelikle, kaynak kodları GitHub deposundan yerel makinenize klonlayın:
+
+```bash
+git clone https://github.com/bahattinyunus/teknofest_helikopter_tasarim.git
+```
+
+Proje dizinine geçiş yapın:
+
+```bash
+cd teknofest_helikopter_tasarim
+```
+
+Numerik hesaplamalar ve görselleştirme için gerekli olan `numpy` ve `matplotlib` kütüphanelerini yükleyin. Bu kütüphaneler, sırasıyla matris operasyonları ve grafik çizimi için endüstri standardıdır:
+
+```bash
+pip install numpy matplotlib
+```
+
+Kurulum tamamlandıktan sonra, performans analiz modülünü şu komutla çalıştırabilir ve terminal ekranında analiz sonuçlarını anlık olarak görüntüleyebilirsiniz:
+
+```bash
+python Hesaplamalar/performance_calculator.py
+```
+
+## 🔄 Geliştirme Süreci
+
+VERTİX-H1, yaşayan bir yazılım projesi olarak sürekli gelişim halindedir. Bu süreç, modern yazılım geliştirme metodolojileri ile disipline edilmiştir.
+
+### Versiyonlama
+
+Proje, değişikliklerin takibi ve uyumluluğun korunması amacıyla anlamsal sürümleme (Semantic Versioning - SemVer) prensiplerine sıkı sıkıya bağlıdır. Her sürüm numarası, yapılan değişikliğin niteliğini (yama, küçük özellik, büyük değişiklik) ifade edecek şekilde `MAJOR.MINOR.PATCH` formatında güncellenir. Bu sayede kullanıcılar ve geliştiriciler, hangi sürümün hangi özellikleri içerdiğini ve geriye dönük uyumluluk durumunu net bir şekilde anlayabilirler.
+
+### Test
+
+Havacılık yazılımlarında hata toleransı sıfıra yakındır. Bu nedenle, projeye eklenen her yeni özellik veya yapılan her kod değişikliği, zorlu test süreçlerinden geçer. Birim testleri (Unit Tests), her bir fonksiyonun yalıtılmış ortamda beklenen çıktıyı verip vermediğini kontrol ederken; entegrasyon testleri, farklı modüllerin (örneğin aerodinamik modülü ile motor modülü) birbiriyle uyumlu çalışıp çalışmadığını doğrular.
+
+## 👨‍💻 Yazar Hakkında
+
+<div align="center">
+
+### Bahattin Yunus Çetin
+
+**IT Architect**
+
+Trabzon Of'ta Üniversite Öğrencisi
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/bahattinyunus/)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github)](https://github.com/bahattinyunus)
+
+</div>
+
+---
+
+<div align="center">
+  <i>"Bilgiyi tasarıma, tasarımı geleceğe dönüştürüyoruz."</i>
+</div>
